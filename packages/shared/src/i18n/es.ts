@@ -652,7 +652,6 @@ export const es = {
     "close": "Cerrar",
     "cancel": "Cancelar",
     "save": "Guardar",
-    "edit": "Editar",
     "delete": "Eliminar",
     "loading": "Cargando",
     "back": "Volver",
@@ -800,7 +799,6 @@ export const es = {
       "saving": "Guardando",
       "saved": "Formulario guardado",
       "needField": "Elige al menos un campo",
-      "demoDisabled": "Los formularios públicos están desactivados en el entorno de demostración.",
       "closed": "Este formulario está cerrado",
       "full": "Este formulario ya no acepta más respuestas",
       "submitted": "Enviado",
@@ -1356,12 +1354,6 @@ export const es = {
       "title": "Abrir al iniciar sesión",
       "aria": "Iniciar EdgeEver al arrancar el sistema",
       "requiresApproval": "Permite EdgeEver en los Ajustes del Sistema para completar la activación.",
-      "saveFailed": "No se pudo guardar esta configuración."
-    },
-    "menuBar": {
-      "title": "Ocultar barra de menú automáticamente",
-      "description": "Oculta la barra de menú de la ventana de forma predeterminada. Usa el atajo de barra de menú (Alt + 0 por defecto) para mostrarla u ocultarla.",
-      "aria": "Ocultar automáticamente la barra de menú de la ventana",
       "saveFailed": "No se pudo guardar esta configuración."
     },
     "spellcheckTitle": "Subrayar errores ortográficos",
@@ -2210,7 +2202,7 @@ export const es = {
       "builtin": "Agente integrado",
       "builtinHint": "Usa los servicios de modelos y herramientas configurados abajo.",
       "local": "Agente local (ACP)",
-      "localHint": "Se conecta a un agente local mediante ACP, otorga acceso de lectura y escritura a las notas de la cuenta actual y también impulsa la generación con IA de los plugins de escritorio.",
+      "localHint": "Se conecta a un agente local mediante ACP y otorga automáticamente acceso de lectura y escritura a las notas de la cuenta actual.",
       "adapter": "Agente",
       "codex": "Codex",
       "antigravity": "Antigravity",
@@ -2745,9 +2737,6 @@ export const es = {
       },
       "toggleSidebar": {
         "label": "Mostrar/ocultar barra lateral"
-      },
-      "toggleMenuBar": {
-        "label": "Mostrar/ocultar barra de menú"
       },
       "focusTitle": {
         "label": "Enfocar título de la nota"
@@ -3384,7 +3373,6 @@ export const es = {
     "publishImageAddressFailed": "El alojamiento de imágenes debe ser accesible desde Internet. Las plataformas de publicación no pueden leer direcciones locales o privadas.",
     "publishImageUploadFailed": "No se pudo cargar o subir la imagen. Comprueba la imagen y su alojamiento y vuelve a copiar.",
     "publishImageRenderFailed": "No se pudo renderizar el diagrama. Comprueba el código Mermaid y vuelve a copiar.",
-    "publishImageDemoDisabled": "El alojamiento público integrado de imágenes está desactivado en el entorno de demostración.",
     "outline": "Esquema",
     "showOutline": "Mostrar esquema",
     "hideOutline": "Ocultar esquema",
@@ -3587,9 +3575,7 @@ export const es = {
     "passwordRateLimited": "Demasiados intentos. Inténtalo de nuevo más tarde.",
     "showUpdatedAt": "Mostrar fecha de última actualización",
     "showBranding": "Mostrar distintivo de EdgeEver",
-    "publishedWith": "Impulsado por EdgeEver",
-    "independentHostingNotice": "El contenido es alojado de forma independiente por este sitio",
-    "demoDisabled": "El uso compartido público está desactivado en el entorno de demostración.",
+    "publishedWith": "Publicado con EdgeEver",
     "readOnly": "Compartido de solo lectura",
     "publicLoading": "Cargando nota compartida",
     "publicUpdated": "Actualizada {{time}}",
@@ -3913,11 +3899,6 @@ export const es = {
     "resetPassword": "Restablecer contraseña",
     "resetTitle": "Restablecer contraseña de {{username}}",
     "resetDescription": "Las demás sesiones de esta cuenta se revocarán tras el restablecimiento.",
-    "deleteTitle": "Eliminar miembro {{username}}",
-    "deleteDescription": "Al eliminar esta cuenta se revocarán de inmediato todas sus sesiones y se borrarán de forma permanente su espacio de trabajo personal, notas, libretas, etiquetas, elementos compartidos y archivos adjuntos. Esta acción no se puede deshacer.",
-    "deleteConfirmAction": "Eliminar cuenta permanentemente",
-    "deleting": "Eliminando...",
-    "deleteFailed": "No se pudo eliminar la cuenta del miembro. Inténtalo de nuevo.",
     "enabled": "Habilitado",
     "disabled": "Deshabilitado",
     "failed": "Error en la operación de la cuenta. Comprueba los datos e inténtalo de nuevo.",
